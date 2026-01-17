@@ -1,0 +1,111 @@
+.Navbar{
+ background-color: #E8F3F8;
+}
+.Navbar-top{
+   display: flex;
+   width: 100%;
+   height: 150px;
+}
+.Navbar-top .Navbar-top1{
+    width: 30%;
+    height: 100%;
+    display: flex;
+}
+.Navbar-top .Navbar-top1 img{
+    width: 120px;
+    height:120px;
+    margin: auto;
+    cursor: pointer;
+}
+.Navbar-top .Navbar-top2{
+    width: 40%;
+    height: 100%;
+    display: flex;
+}
+.Navbar-top .Navbar-top2 .search{
+    width: 100%;
+    display: flex;
+}
+.Navbar-top .Navbar-top2 .search span{
+    width: 90%;
+    height: 34px;
+    margin: auto;
+    padding: 5px;
+    border-radius:22px;
+    background-color: #f8f9fa;
+}
+.Navbar-top .Navbar-top2 .search span input{
+    width: 80%;
+    height:30px;
+    border: none;
+    outline: none;
+    background-color: #f8f9fa;
+    margin-left:10px ;
+    font-size: 16px;
+}
+.Navbar-top .Navbar-top3{
+    width: 30%;
+    height: 100%;
+    /* display: flex; */
+}
+.Navbar-top .Navbar-top3 button{
+    /* margin: auto 20px auto auto; */
+    background-color: #f8f9fa;
+    color: #000000;
+    padding: 10px 15px;
+    border: none;
+    border-radius:20px;
+    cursor: pointer;
+    font-size: 20px;
+}
+.Navbar-under{
+    display: flex;            
+    justify-content: space-between; 
+    align-items: center;     
+    padding: 10px 20px;       
+    background-color: #f8f9fa; 
+}
+.Navbar-under .content{
+    width: max-content;
+    text-align: center;
+    padding: 10px 20px;
+    cursor: pointer;          
+    white-space: nowrap;  
+    font-size: 20px;    
+}
+.content-table {
+    width:calc(100% - 40px);
+    padding: 10px 20px;
+}
+.content-table .list-container{
+    width: 100%; 
+}
+.content-table .list-container ul {
+    list-style-type: none; 
+    padding: 0;
+    margin: 0;
+   width: 20%;
+}
+.content-table .list-container .list-nd {
+    padding: 15px 10px 15px 20px;
+    display: block;
+    margin: 0px 0px 0px 10px; 
+    border-radius: 8px 0px 0px 8px;
+    /* background-color: rgb(255, 255, 255); */
+}
+.content-table .list-container .list-dg{
+    width: 90%;
+    height: 2px;
+    background-color: #ffffff;
+    margin:0px;
+    margin-left: 10%;
+}
+.content-table .vertical-product{
+    width: 80%; 
+    background-color: #fff;
+    padding-left:30px ;
+    border-radius:0px 10px 10px 0px;
+}
+.content-table .vertical-product h3{
+    
+}

@@ -1,0 +1,154 @@
+.form-login-logout{
+    display: flex;
+    width: 70%;
+    height:max-content;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.form-login-logout .form-login{
+    width: 50%;
+    background-color: var(--background-color);
+}
+.form-login-logout .form-login h1{
+    color: var(--color-1);
+    text-align: center;
+}
+.form-login-logout .form-login .form-login-1{
+    width:70%;
+    margin:10px auto;
+    color: var(--color-1);
+}
+.form-login-logout .form-login .form-login-1 .Notification{
+    width:100%;
+    margin: 5px;
+    font-size: 12px;
+    color: var(--color-5);
+}
+.form-login-logout .form-login .form-login-1 .forgot-password{
+    width:100%;
+    margin: 5px;
+    font-size: 14px;
+    text-align: right;
+}
+.form-login-logout .form-login .form-login-1 .forgot-password a{
+   color: #fff;
+   text-decoration: none;
+}
+.form-login-logout .form-login .form-login-1 .line-button {
+    width:100%;
+    display: flex;
+    margin: 10px 0px 20px 0px;
+}
+.form-login-logout .form-login .form-login-1 .line-button span{
+    margin:0px 5px;
+    border: 1px solid #fff;
+    border-radius:50% ;
+    padding:2px 6px;
+}
+.form-login-logout .form-login .form-login-1 .line-button .line{
+    width:20%;
+    margin:auto;
+    height: 2px;
+    background-color: #fff;
+}
+.form-login-logout .form-login .form-login-1 .line-button .button{
+    width:50%;
+    margin: auto;
+    color: var(--background-color);
+    padding:10px 20px;
+    text-align: center;
+    border: none;
+    background-color: #fff;
+    font-size: 20px;
+    border-radius: 10px;
+}
+.form-login-logout .form-login .form-login-1 hr{
+    width:100%;
+    height: 2px;
+    background-color: #fff;
+    border: none;
+}
+.form-login-logout .form-login .username{
+   display: flex;
+   width: 100%;
+   border-radius:10px ;
+   border: 1px solid var(--background-icon);
+   margin-top: 5px;
+   background-color: var(--color-1);
+}
+.form-login-logout .form-login .icon{
+   color: black;
+   height: 15px;
+   margin: auto;
+ }
+.form-login-logout .form-login .username input{
+    width: 80%;
+    border: none;
+    outline: none;
+    margin: 5px 10px;
+    background-color:transparent;
+ }
+.form-login-logout .form-login .password{
+    display: flex;
+    width: 100%;
+    border-radius:10px ;
+    border: 1px solid var(--background-icon);
+    margin-top: 5px;
+    background-color: #fff;
+}
+.form-login-logout .form-login .password input{
+    width: 80%;
+    border: none;
+    outline: none;
+    margin: 5px 10px;
+    background-color: transparent;
+}
+.form-login-logout .form-logout{
+    width: 50%;
+    background-color: var(--background-icon);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form-login-1 .input-icon{
+    width:20%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form-login-1 .button-icon{
+    width:40%;
+    border: 1.5px solid rgb(255, 255, 255);
+    margin: auto;
+    padding: 5px 0px;
+    border-radius:5px ;
+}
+.form-login-1 .button-icon p{
+   margin: 0;
+   text-align: center;
+}
+.form-login-1 a{
+    margin-left: 10px;
+    color: #fff;
+    text-decoration: none;
+}
+.form-introduce{
+   width: 80%;
+   color: var(--background-color);
+   text-align: center;
+}
+.form-introduce h1{
+   margin: 0;
+}
+.f414{
+    display: flex;
+    width: 100%;
+}
+.f414-2{
+    width:10%;
+}
+.f414-1{
+    width:45%;
+}

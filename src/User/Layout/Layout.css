@@ -1,0 +1,50 @@
+:root{
+    --background-color:#39588A;
+    --background-icon:#A9BDD7;
+    --color-1:#ffffff;
+    --color-2:#FFEADD;
+    --color-3:#FFD0BB;
+    --color-4: #f8f9fa;;
+    --color-5:#ff0000;
+}
+.Desktop{
+    background-color:var(--color-3);
+    margin: 0;
+}
+body{
+    margin: 0;
+    background-color: var(--color-4);
+}
+.product-min{
+    width: calc(100% - 70% - 20px);
+    height: 50px;
+    display: flex;
+    background-color: var(--color-1);
+    border-radius:10px;
+    padding: 10px;
+    margin:10px auto;
+}
+.product-min img{
+   height: 100%;
+}
+.product-min p{
+    text-align: center;
+    margin: auto;
+}
+.product-max{
+    width: calc(100% - 75% - 20px);
+    height: max-content;
+    background-color: var(--color-1);
+    border-radius:10px;
+    padding: 10px;
+    margin:10px;
+}
+.product-max img{
+   width: 80%;
+   display: flex;
+   margin: auto;
+}
+.product-max p{
+    text-align: center;
+    margin: auto;
+ }

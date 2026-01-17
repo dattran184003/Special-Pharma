@@ -1,0 +1,94 @@
+.Desktop .control-produvt{
+    display: flex;
+    width: 100%;
+    background-color: #E8F3F8;
+}
+.Desktop .control-produvt .control-1{
+    width: 25%;
+}
+.Desktop .control-produvt .control-1 h3{
+    width: 70%;
+    background-color: #fff;
+    padding: 10px 20px;
+    margin:7px auto;
+    border-radius:10px ;
+}
+.Desktop .control-produvt .control-2{
+    width: 75%; 
+}
+.Desktop .control-produvt .control-2 h3{
+    float: left; 
+    margin: 0;
+    height: 59px;
+    display: flex;
+    align-items: center;
+}
+.Desktop .control-produvt .control-2 .filter-2{
+    display: flex;
+    float: right; 
+    margin-right:10px ;
+}
+.Desktop .control-produvt .control-2 .filter-2 button{
+    height: max-content;
+    padding: 7px 20px;
+    margin-left:10px ;
+    border:none;
+    background-color: #fff;
+    border-radius:25px ;
+    align-self:center;
+    position: relative;
+    overflow: hidden;
+}
+.Desktop .control-produvt .control-2 .filter-2 button .icon-button{
+    background-color: #FF751A;
+    color:#fff;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 8px 3px;
+    display: none;
+}
+.Desktop .control-produvt .control-2 .boss-button button{
+    background-color: transparent;
+    color: #fff;
+    height: 28px;
+    width: 28px;
+    border-radius:50%;
+    padding: 0px;
+    margin: 0px;
+    align-self:center;
+    border: none;
+}
+.Desktop .control-produvt .control-2 .boss-button button:nth-child(1){
+    margin-right: 5px;
+}
+.Desktop .control-produvt .control-2 .boss-button button:nth-child(2){
+    margin-left: 5px;
+}
+.Desktop .control-produvt .control-2 .boss-button{
+    background-color: #fff;
+    height: max-content;
+    border-radius:25px;
+    margin-left:10px ;
+    align-self:center;
+    padding: 2px;
+}
+.Desktop .list-product{
+    display: flex;
+    flex-wrap: wrap;
+}
+.constent-filter{
+    position: relative;
+}
+.constent-filter .information-filter{
+    width: 70%;
+    height: 300px;
+    background-color: #fff;
+    padding: 0px 20px;
+    position: absolute;
+    top: -17px;
+    left: 50%;
+    transform: translate(-50%);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}

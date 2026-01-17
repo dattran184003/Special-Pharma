@@ -1,0 +1,111 @@
+.form-product-1{
+    display: flex;
+    background-color: aliceblue;
+    height: 250px;
+    width:calc(100% - 26px);
+    border-radius:15px;
+    overflow: hidden;
+    background-color: #fff;
+    margin: 3px;
+    padding: 10px;
+}
+.form-product-1 .form-product-img{
+    width: 40%;
+    position: relative;
+}
+.form-product-1 .form-product-img img{
+    width: 80%;
+    height: 80%;
+    object-fit: cover;
+}
+.form-product-1 .form-product-body {
+    width:60% ;
+    position: relative;
+}
+.form-product-1 .form-product-img .form-product-body-discount {
+   position: absolute;
+   top: -10px;
+   left: -35px;
+   background-color: #FF751A;
+   color: #fff;
+   transform: rotate(-45deg);
+}
+.form-product-1 .form-product-img .form-product-body-discount p{
+   padding: 10px 25px 5px 25px;
+   margin: 0;
+   font-size: 14px;
+}
+.form-product-1 .form-product-body .form-product-body-name {
+    width: 100%;
+    height: 50px;
+}
+.form-product-1 .form-product-body .form-product-body-name span{
+    width: 100%;
+    font-size: 18px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.form-product-1 .form-product-body .form-product-body-price h3{
+   margin: 5px 0px;
+   font-size: 20px;
+}
+.form-product-1 .form-product-body .form-product-body-price s{
+    font-size: 16px;   
+    color: #4a4f63;
+ }
+.form-product-1 .form-product-body .form-product-body-price p{
+    margin: 10px 0px;
+    padding: 5px 10px;
+    background-color: #f0f0f0;
+    width: max-content;
+    color: #4a4f63;
+    border-radius:7px ;
+}
+.form-product-1 .form-product-body .form-product-body-price .list-button{
+    display: flex;
+    position: absolute;
+    bottom: 50px;
+    width: 100%;
+}
+.form-product-1 .form-product-body .form-product-body-price .list-button button{
+    background-color: #f0f0f0;
+    width: 50%;
+    border-radius:7px ;
+    border: none;
+    padding:5px 10px;
+    margin-right:5px ;
+}
+.form-product-1 .form-product-body  .form-product-foot{
+    width:calc(100%);
+    display: flex;
+    margin-top: 20px;
+    position: absolute;
+    bottom: 0;
+}
+.form-product-1 .form-product-body .form-product-foot .icon-product{
+    display: none;
+    transform-origin: center center;
+    transition: transform 0.3s ease-in-out;
+}
+.form-product-1 .form-product-body .form-product-foot button{
+    width:99%;
+    background-color: #FF751A;
+    border: none;
+    height: 40px;
+    border-radius:5px;
+    color: #fff;
+}
+.form-product-1 .form-product-body .form-product-foot button span{
+    transition: all 0.3s ease-in-out;
+}
+.form-product-1 .form-product-body .form-product-foot button:hover .icon-product{
+    display: inline;
+    transition: 0.5s linear;
+ }
+ .form-product-1 .form-product-body .form-product-foot button:hover span{
+     display: none;
+     transition: 1s linear;
+  }
