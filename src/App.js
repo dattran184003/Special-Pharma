@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, HashRouter } from 'react-router-dom';
 import Home from './User/View/home';
 import Logout from './User/View/logout';
 import Navbar from './User/View/mudole/navbar';
@@ -15,7 +15,7 @@ import Product1 from './User/View/product1';
 const App = () => {
   return (
     <>
-      <BrowserRouter>
+      <HashRouter>
         <Routes>
           <Route index element={<Home/>} ></Route>
           <Route path="Logout" element={<Logout />} /> 
@@ -28,9 +28,8 @@ const App = () => {
           <Route path="ProductDetails/:id" element={<ProductDetails />} />
           <Route path="Manage" element={<Manage />} />
           <Route path="ProductManage" element={<ProductManage />} />
-        </Routes>
-        
-      </BrowserRouter>
+        </Routes> 
+      </HashRouter>
     </>
   );
 }
