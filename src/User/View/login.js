@@ -126,7 +126,7 @@ const Desktop = () => {
           <div class='form-introduce'>
             <h1>Chào mừng bạn !</h1>
             <h1>Đã quay chở lại với nhà thuốc Phú Sang.</h1>
-            <h3>Vui lòng đăng nhập để hưởng những đặc quyền dành cho thành viên.</h3>
+            <h3>Vui lòng đăng nhập để hưởng những đặc quyền dành cho khách hàng.</h3>
           </div>
           
         </div>

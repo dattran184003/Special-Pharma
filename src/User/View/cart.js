@@ -4,6 +4,7 @@ import "../Layout/cart.css";
 import Navbar from './mudole/navbar';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faCapsules, faCartShopping, faCheck, faChevronRight, faDisease, faMicroscope, faMinus, faPlus, faSyringe } from '@fortawesome/free-solid-svg-icons';
+import Foot from './foot';
 
 function Cart() {
   const [windowWidth, setWindowWidth] = useState(window.innerWidth);
@@ -36,15 +37,9 @@ const Desktop = () => {
   const [voucher,setvoucher] = useState(0); // Giảm giá voucher
   const [Save,setSave] = useState(0); // Tiết kiệm được =  (Giảm giá trực tiếp +  Giảm giá voucher)
   const product = [
-    {id:1,img:"5-2-vitamin-b.jpg",name:"vitamin B",price:100000,discount:15},
-    {id:2,img:"5-2-vitamin-b.jpg",name:"vitamin D",price:200000,discount:0},
-    {id:3,img:"5-2-vitamin-b.jpg",name:"vitamin E",price:300000,discount:10},
-    {id:4,img:"5-2-vitamin-b.jpg",name:"vitamin F",price:400000,discount:0},
-    {id:5,img:"5-2-vitamin-b.jpg",name:"vitamin B1",price:500000,discount:20},
-    {id:6,img:"5-2-vitamin-b.jpg",name:"vitamin E1",price:600000,discount:0},
-    {id:7,img:"5-2-vitamin-b.jpg",name:"vitamin F1",price:700000,discount:10},
-    {id:8,img:"5-2-vitamin-b.jpg",name:"vitamin B2",price:800000,discount:5},
-    {id:9,img:"5-2-vitamin-b.jpg",name:"vitamin C",price:900000,discount:0}
+    {id:1,img:"11.jfif",name:"Panadol Extra (Hộp đỏ)",price:234000,discount:5},
+    {id:2,img:"51.jfif",name:"Tiffy Dey (Vỉ màu xanh lá)",price:112500,discount:0},
+    {id:3,img:"111.jfif",name:"vitamin EGaviscon (Dạng gói hỗn dịch)",price:240000,discount:0}
   ];
   const vouchers = [
     {img:"imges/5-2-vitamin-b.jpg",name:"Giảm 10% cho đơn hàng từ 0k tối đa giảm 100k",startdate:"9/10/2024",enddate:"10/10/2024",note:"",quantity:"100",used:"26",condition:"",value:"",type:"1"},
@@ -135,7 +130,15 @@ const Desktop = () => {
                             <h3>Thành tiền</h3>
                         </div>
                         <div class='foot-hd-right'>
-                            <p><s>{TotalAmount.toLocaleString('vi-VN') + ' đ'}</s></p>
+                          {Save === 0?
+                            <>
+                              <p style={{color:"#fff"}}><s>{TotalAmount.toLocaleString('vi-VN') + ' đ'}</s></p>
+                            </>
+                            :
+                            <>
+                              <p><s>{TotalAmount.toLocaleString('vi-VN') + ' đ'}</s></p>
+                            </>
+                          }
                             <h3>{(TotalAmount - Save).toLocaleString('vi-VN') + ' đ'}</h3>
                         </div>
                     </div>
@@ -152,7 +155,7 @@ const Desktop = () => {
             <div class='cart-right'>
              <table>  
               <thead>
-                <tr>
+                <tr style={{height:"40px"}}>
                   <th>
                     <label class="container">
                       <input type="checkbox" checked={selectAll} onChange={handleSelectAll}></input>
@@ -203,12 +206,12 @@ const Desktop = () => {
                       <th>
                       {(item.discount === 0) ? (item.price * count ).toLocaleString('vi-VN') + " đ" : (((item.price) - ((item.price * item.discount) / 100 ))* count).toLocaleString('vi-VN') +" đ" }
                       </th>
-                      <th><button>Xóa</button></th>
+                      <th><button class="delete-product">Xóa</button></th>
                     </tr> 
                     ))} 
                  </tbody>    
                 <tfoot>
-                  {/* <tr>
+                  <tr>
                     <th>
                       <label class="container">
                         <input type="checkbox" checked={selectAll} onChange={handleSelectAll}></input>
@@ -216,7 +219,7 @@ const Desktop = () => {
                       </label>
                     </th>
                     <th>sản phẩm ({productCount})</th>
-                  </tr> */}
+                  </tr>
                 </tfoot>
               </table>
             </div>
@@ -287,7 +290,7 @@ const Desktop = () => {
             </div>
           </div>
         </div>
-        
+        <Foot/>
     </body>
   );
 };

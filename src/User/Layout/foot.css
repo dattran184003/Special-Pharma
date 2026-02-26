@@ -1,0 +1,41 @@
+.Foot-top{
+    width:calc(100% - 40px) ;
+    background-color: #e8f3f8;
+    padding:10px 20px;
+    margin-top: 10px;
+    display: flex;
+}
+.Foot-top .foot-item{
+    width:20% ;
+    font-size: 14px;
+}
+.Foot-top .foot-item a{
+    padding: 15px 30px 0px 0px;
+    display: block;
+    text-decoration: none;
+    color: rgb(26, 86, 219);
+}
+.Foot-bot{ 
+    background-color: #e8f3f8;
+    padding-bottom: 20px;
+}
+.Foot-bot hr{ 
+   margin: 0px auto;
+   width: 90%;
+   background-color: #edf0f3;
+   height: 1px;
+}
+.Foot-bot p{ 
+   margin: 10px auto;
+   width: 70%;
+   text-align: center;
+}
+.Foot-bot ul{
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   margin:auto;
+   width: 70%;
+}
+.Foot-bot li{
+  padding-right: 10px;
+}

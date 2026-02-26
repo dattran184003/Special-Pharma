@@ -4,7 +4,7 @@ import "../Layout/productList.css";
 import Product from './product';
 import Product1 from './product1';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faCheck, faRectangleList, faTable } from '@fortawesome/free-solid-svg-icons';
+import { faAnglesDown, faCheck, faRectangleList, faTable } from '@fortawesome/free-solid-svg-icons';
 
 function ProductList() {
 
@@ -151,14 +151,14 @@ return (
         </div>
       </div>
     </div>
-    <div style={{display:"flex"}}>
+    <div style={{display:"flex",marginTop:"8px"}}>
       <div className='constent-filter' style={{width: filter ? "0" :"25%"}}>
         <div className='information-filter'  style={{display: filter ? "none" :"block"}}>
 
         </div>
       </div>
       <div className='list-product'  style={{width: filter ? "100%" :"75%"}}>
-        {listproduct.map((product) => (
+        {listproduct.sort(() => 0.5 - Math.random()).slice(0, 12).map((product) => (
           <>
             {(formproduct === true)?
               <div style={{width: filter ? "25%" :"calc(100%/3)"}}>
@@ -171,8 +171,12 @@ return (
             }
           </>
         ))}
+        <div style={{display:"flex",margin:"auto"}}>
+          <p style={{margin:"5px"}}><FontAwesomeIcon icon={faAnglesDown} /> xem thêm</p>
+        </div>
       </div>
     </div>
+     
   </body>
  );
 };

@@ -105,6 +105,7 @@ const Desktop = ({product,unit,img,class1,class2}) => {
     setClickedunit(unit);
     setSelectedColor(unit);
   };
+  
 return (
   <body class='form-product' key={product.id} >
           <div class='form-product-head'>
